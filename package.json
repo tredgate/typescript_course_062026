@@ -1,0 +1,24 @@
+{
+  "name": "typescript_course_062026",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tredgate/typescript_course_062026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tredgate/typescript_course_062026/issues"
+  },
+  "homepage": "https://github.com/tredgate/typescript_course_062026#readme",
+  "description": "",
+  "dependencies": {
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
