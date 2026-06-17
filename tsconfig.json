@@ -8,8 +8,9 @@
     "resolveJsonModule": true,
     "moduleResolution": "node16",
     "noEmit": true,
-    "allowImportingTsExtensions": true
+    "allowImportingTsExtensions": true,
+    "types": ["@types/node", "@types/mocha", "@types/chai"]
   },
-  "include": ["src"],
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "tests/**/*.ts"],
   "exclude": ["node_modules", "dist"]
 }

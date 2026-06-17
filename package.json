@@ -2,8 +2,10 @@
   "name": "typescript_course_062026",
   "version": "1.0.0",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "mocha",
+    "test:run": "mocha"
   },
   "repository": {
     "type": "git",
@@ -18,7 +20,20 @@
   "homepage": "https://github.com/tredgate/typescript_course_062026#readme",
   "description": "",
   "dependencies": {
+    "@types/chai": "^5.2.3",
+    "@types/mocha": "^10.0.10",
+    "chai": "^6.2.2",
+    "dayjs": "^1.11.21",
+    "mocha": "^11.7.6",
+    "ts-node": "^10.9.2",
     "tsx": "^4.22.4",
     "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@faker-js/faker": "^10.4.0",
+    "eslint": "^10.5.0",
+    "eslint-config-prettier": "^10.1.8",
+    "typescript-eslint": "^8.61.1"
   }
 }
